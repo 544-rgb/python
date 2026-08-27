@@ -7,6 +7,6 @@ nterms = 10
 if nterms <= 0:
    print("Please enter a positive integer")
 else:
-   print("Fibonacci sequence:")
+   print("Fibonacci sequence for students:")
    for i in range(nterms):
        print(recur_fibo(i))
